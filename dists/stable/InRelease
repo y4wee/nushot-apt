@@ -4,36 +4,40 @@ Hash: SHA512
 Architectures: amd64
 Codename: stable
 Components: main
-Date: Mon, 30 Nov 2026 10:55:34 +0000
+Date: Mon, 30 Nov 2026 12:08:37 +0000
 Description: Dépôt apt de Nushot
 Label: Nushot
 Origin: Nuprod
 Suite: stable
 MD5Sum:
- fcad9bcf2c0938f88aeb55642fbd55a7             1298 main/binary-amd64/Packages
- 36aaacbe9578fce7ea2a5965b187960a              784 main/binary-amd64/Packages.gz
+ b9d91c2230bb1fe76236d2d3ae54816f             1109 Release
+ e3537b13942ffc26a6553dc66851f27a             2597 main/binary-amd64/Packages
+ d8badecb8486d409fe0e5fa72ea96207              991 main/binary-amd64/Packages.gz
 SHA1:
- 41a84cbf7cc7d09c3c28e273e8949df0362dd7fa             1298 main/binary-amd64/Packages
- 3ccd82deeab6d5b1d78619b2e360b1e40e9a2d13              784 main/binary-amd64/Packages.gz
+ 986ba7ccfbfdcf5b6bb4344aecadd8a7ac43c1de             1109 Release
+ 40115bce8ee4756c32efcc73820a94061356690c             2597 main/binary-amd64/Packages
+ 0a0931964bbd7934576970276eacd4e41fe59078              991 main/binary-amd64/Packages.gz
 SHA256:
- dd8326b9ff48630b0e6f072ab9f0a664abcc8431d4c49ccd71ebb95c08d948ba             1298 main/binary-amd64/Packages
- 8997dfca42bd8da555bcca01cb0054dc539d91224d1256253d367c92937201a1              784 main/binary-amd64/Packages.gz
+ fe7eae9ea4bfca8fe1046bb577cebca80164e14ffe76bc90c6dcd436c91fc254             1109 Release
+ 954920677420dbe38e3776f489eb2b498afa338c2d37bf4ff0b0e6704d3f9678             2597 main/binary-amd64/Packages
+ b18de21d5a4cf2d62e9ad1a8ab0ed3a3a5ea9dea865c2a3251a479e4d7831f27              991 main/binary-amd64/Packages.gz
 SHA512:
- 2a2e56eafc04d1b7faaf4396bf3e177e1f494ad17ccbabed75c00b45a6fa4d59a654bd60a5dae057aa4c74594c82d6a8cf88b9e5f115b49380c335e2234f32c5             1298 main/binary-amd64/Packages
- 1f0393d3e82990b571862c93b4aa69ea0f0e216bc6ceb41af48143e06a1612f4770ab1ae7fc63bd5038dccf4c85068704fc89ad46db81fece7ca59920bf7c648              784 main/binary-amd64/Packages.gz
+ 42c9ecd50799dd938e75c51c4c9e4fe9bcecfc0e7a51232d2be56a9a9d963173c14af2111e7937db102139f25eb091537b9137db560683547c4952567bd3f1d6             1109 Release
+ 9de920baffcd7d23dee17765453fa6c738f54e1f0da3fa440ec21716dcb1cbf81e1617260052dfce956519e037529cc5ba3bc67310eb4ae42979c83fc2d261f8             2597 main/binary-amd64/Packages
+ 6f251993650ef12d086ed9e0e2a2b7876ac98027b583dae585f4044d4a1201f292363f4654faec1f72e9259872de297ae75cef7533642d88861b54bc1fef3e02              991 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEt8DrI5YLuR6L57JR1zgWKEFys6wFAmsNViYACgkQ1zgWKEFy
-s6xv7BAAoSmAhK+dfsdpUQJbZobcdojkN0jum//ys8BrRAmyzmRiK4Qg85VaIwXc
-vgoZz2cj6qPCpPMPzX+C+wuSIFlfk/WeaxWbXjk3ElKiIXOpAQoaTY58ojPdtmTv
-u5gGS0jnlHC/A4b4msKY2iSlWa6LBfITaEzqQTIrcwHMloFRG80fI5AfHPIVONWt
-5uFpS7OcreW14X2jQAzBCZRj16XrI3fnOh+CH+RrGu+8ce3sT9Ch4K0Ele8sHkoU
-v6EWOyZdvn5OR6fDhz4nmFtlYrZBhgCWDjh4AUswPCn0779Nilp0+YwoC3gBxl5J
-vAVb5Xzv2o/onKZ57YzXZLIXYaAjpbIgpxc/yLt0LP6Uz+NRNXHWgCD+E0MEDqPb
-o3kXED3PIYYa8l8Zkh4p05bRZgu0ozm1usUHeathhYx5kfX37pq4suFUM7U/CfhK
-BS49UnmaD7k5wW95Dx3hXw766G0TdTLOyfbPjaayqdfwxnmPIZ7WAuRCaBeYhubC
-nxvhdIRxhyDEUvfIKHVZKHkSlvbUr1F9RPUGH+s/PjECD3q3mNtZN9k53SXdiI6h
-At8CW/N6Qzfbbnb4Na3GRaJxWkKwPq0x6F/Jk+LWK2AhTSseQ5zNJr3/zraQln+d
-gt+z/0Ymu31sciOvl9DOR7W7VHB5JiwcFDK0YUQYx/cYzCQkOas=
-=55qe
+iQIzBAEBCgAdFiEEt8DrI5YLuR6L57JR1zgWKEFys6wFAmsNZ0UACgkQ1zgWKEFy
+s6y0QBAAkPSMwjMnsWzCjWLPdGbDe0scyR4AvzZ/5SIxZCjjq/c9Jy1tTGSDH9eO
++qzWUQfCvHoLZxqpF9gTQyFP14AYcEtGlx5ROdk09uYVWYB+oQ+CFbAs/S6eSqze
+m0vkBx+uQbenrZKo7K40Cgp7D5A4555KiuXNM+oQF3fNAKzNBbMb7PU8AKuXXYSp
+6nG2PTRP/qr6jv/Nhwjxxawhb8oUKzaY9I9KHgbJ73cPEMoDRS2fJG82iZM7Q95o
+rc+AIA3WLTfJ2M3KDd9MqH/mKcGIhG0tgJcNNhiwLF8LBbSGlsyM09daeHerskK+
+8LJFmvisosSTAI2jgv4SpAjwWTt2NWagm5GiTPJ2mPwiqaIwh/t4vHblB5ZSpSTo
+uG8ycfZ5wXTX1SuOIVHdy0aHQqvAGyGtuzyLt6zVZ9h0BUd/Eg/7KRBFrSH9aCvG
+4lWAgjZ+DyKc//9oEN7k07AP6oWglFPrLW1MlF++atfqAsXekxZjyZrOscabS8By
+U42tBJS9Ipjx5m77nZHdmu/9bEYiOSUff/bNT37XNAhrpa59kuYjykyX2ouhwoAc
+tV64qAdkXh8ib/ZVAWEUnv44q3rDroQV4eeHK56OMOs/alet8x5yMTSx4abIW5BJ
+CCUa2sxKCdLKoo/D1UHFhA7qYpCyAkNPnrD4lNyrpsciNu+ezXc=
+=pDZ1
 -----END PGP SIGNATURE-----
