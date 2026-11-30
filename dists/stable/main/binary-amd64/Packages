@@ -1,0 +1,22 @@
+Package: nushot
+Architecture: amd64
+Version: 0.1.0-1
+Priority: optional
+Section: graphics
+Maintainer: Nuprod
+Installed-Size: 990
+Depends: gstreamer1.0-pipewire, gstreamer1.0-plugins-base, gstreamer1.0-plugins-good, libc6 (>= 2.34), libcairo2 (>= 1.4.10), libglib2.0-0 (>= 2.53.1), libgraphene-1.0-0 (>= 1.5.4), libgstreamer-plugins-base1.0-0 (>= 1.10.0), libgstreamer1.0-0 (>= 1.4.0), libgtk-4-1 (>= 4.6.0), libpango-1.0-0 (>= 1.14.0), libpangocairo-1.0-0 (>= 1.14.0), pulseaudio-utils
+Recommends: gstreamer1.0-plugins-ugly, gstreamer1.0-libav, gnome-shell
+Filename: pool/main/n/nushot/nushot_0.1.0-1_amd64.deb
+Size: 407200
+MD5sum: b155f4d9a5c7ad993f76b0016931ed40
+SHA1: 23c7c72a00f02a425bb5c2312c81dde3054c54a9
+SHA256: 423e52af4447a8ce84771196ef68a87246b6bb0ca626beaebdfeb0200917616f
+SHA512: cd596663232efe2d8ac987d785deb3709055b75db60c3c2ab0f59a4395af379f685fa4afcf65e187b4b07bd336e3223908eb6099340c2320a50e69fadeedf0e4
+Homepage: https://www.nuprod.fr
+Description: Capture d'écran avec annotations pour GNOME / Wayland
+ Nushot remplace l'outil de capture d'écran de GNOME : mêmes modes (zone,
+ écran, fenêtre) et enregistrement vidéo avec le son, plus l'annotation de la
+ capture (flèches, formes, texte, surlignage, floutage) avant de l'enregistrer.
+ Fonctionne sous GNOME avec Wayland.
+

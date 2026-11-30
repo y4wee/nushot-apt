@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nushot — installation</title>
+<style>
+  body { font-family: system-ui, sans-serif; max-width: 44rem; margin: 3rem auto; padding: 0 1rem; line-height: 1.5; color: #202024; background: #fff; }
+  pre { background: #202024; color: #f2f2f2; padding: 1rem; border-radius: 8px; overflow-x: auto; }
+  code { font-size: .9rem; }
+  @media (prefers-color-scheme: dark) { body { background: #18181b; color: #eee; } pre { background: #000; } a { color: #9cf; } }
+</style>
+</head>
+<body>
+<h1>Nushot</h1>
+<p>Capture d'écran avec annotations et enregistrement vidéo pour GNOME (Ubuntu 22.04 et suivantes),
+par <a href="https://www.nuprod.fr">Nuprod</a>.</p>
+
+<h2>Installer</h2>
+<p>À faire une seule fois ; les mises à jour arrivent ensuite avec celles du système.</p>
+<pre><code>curl -fsSL https://y4wee.github.io/nushot-apt/nushot.gpg | sudo tee /usr/share/keyrings/nushot.gpg &gt; /dev/null
+echo "deb [arch=amd64 signed-by=/usr/share/keyrings/nushot.gpg] https://y4wee.github.io/nushot-apt stable main" | sudo tee /etc/apt/sources.list.d/nushot.list
+sudo apt update
+sudo apt install nushot</code></pre>
+<p>Lancer ensuite Nushot depuis la liste des applications : un assistant propose de lui donner la touche <kbd>Impr écran</kbd>.</p>
+
+<h2>Désinstaller</h2>
+<p>Rendre d'abord la touche <kbd>Impr écran</kbd> à GNOME depuis l'assistant (Paramètres de Nushot), puis :</p>
+<pre><code>sudo apt remove nushot
+sudo rm /etc/apt/sources.list.d/nushot.list</code></pre>
+
+<p>Empreinte de la clé de signature :<br><code>B7C0 EB23 960B B91E 8BE7  B251 D738 1628 4172 B3AC</code></p>
+</body>
+</html>
