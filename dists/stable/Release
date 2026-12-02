@@ -1,24 +1,24 @@
 Architectures: amd64
 Codename: stable
 Components: main
-Date: Mon, 30 Nov 2026 12:32:16 +0000
+Date: Wed, 02 Dec 2026 14:38:18 +0000
 Description: Dépôt apt de Nushot
 Label: Nushot
 Origin: Nuprod
 Suite: stable
 MD5Sum:
- 6a33da769cb4d45fdfc409b6be734813             1481 Release
- 390a2cae7abd4f0d4f89ba34207726dd             5195 main/binary-amd64/Packages
- 1fb90b6a2e3c19b5a8eb45fbaa2541cb             1387 main/binary-amd64/Packages.gz
+ 8d50cc16c0e42ee7d53ceb66e7234eae             1481 Release
+ b852d42ac8f414e15836995d42f25f42             6494 main/binary-amd64/Packages
+ 659411d7d9defbbf61ec3a9af656ac66             1587 main/binary-amd64/Packages.gz
 SHA1:
- 813456001bdc564390ae1872582410ccec9396f9             1481 Release
- 0341dee5144e7cd2f49775a1b4456d4eefa19902             5195 main/binary-amd64/Packages
- 7eef758e58b7f030baa12fdf0633a266909b3791             1387 main/binary-amd64/Packages.gz
+ cb3b8796996003e0535e1bd5a55a1487f25291bb             1481 Release
+ eeb6bcf954b7497ae49191928deeca9dc87f60a0             6494 main/binary-amd64/Packages
+ 60e30b741f31bd7f98f0f3d5145513f33a28fe91             1587 main/binary-amd64/Packages.gz
 SHA256:
- 3d930177d0e561a1805b65fd68163535d350f6efa1e97beb8295116b46c7069d             1481 Release
- 16186942474335efd8c1a327731eb9fa35cc0688664f71cbd9e61c47ce3bb7c4             5195 main/binary-amd64/Packages
- 9c39c170f7e82049212d25dc12974b14c61b24e68513f4c877e6706ca89a2118             1387 main/binary-amd64/Packages.gz
+ 5379ec6e6ec4aa814ba5a54e90c3ec429146dcd06f04b33df545a8ce4adccfef             1481 Release
+ d96a09c0b359806b2bd5e9e664f4db2bbdce85864c13acca35e743722b1e21f9             6494 main/binary-amd64/Packages
+ 3b1ff89719f29248a213de558ac729e6d734acaf69987b287b373218d99b5b60             1587 main/binary-amd64/Packages.gz
 SHA512:
- b78c34754d568612bed72f765798dca0ef940af2516b72afccd97bf5b00e46373a476c5da54d1c51635fcee1870f2704a0928243c998cbcaeba52f7c3fd260d6             1481 Release
- 5f996d7417802ad820f217c20783e1b9af6f2a5358eab4b69e1e307bac786d0906c77d0e203bf98cfebbfb8c37301a7b6c419b5f1c4bc50da3dc23234188cd1c             5195 main/binary-amd64/Packages
- b8fb8381a11a8b3127bb4c08ceb26e7f72f8aceb9c2db32806172508ecbb8730d532e838de8460ef42113987e382020e10dcba0439ca99976ac80d2957986458             1387 main/binary-amd64/Packages.gz
+ 69b5b5e09798e98a5610d5777ee61c0aa204cb79bf40fbebb568621e12277fe35d492eff3067ce5b47140afb932fd970cc4947a483329e6376b40941671baac0             1481 Release
+ 4623c54a5f722a27b2a44d432af67bc910bc66c1cab38008f58e9d5a163dd917fe4c02b3bfa23e807ccf792b98d19d029900af75e755bfaaadfd96ab62b2f960             6494 main/binary-amd64/Packages
+ b53b783ef1f10cb797f731970ed19898e6e5b95064534444f989b887fa0b488b1642344391934c1148994283576376d27933dc9c8ec921346bd97595aade65a8             1587 main/binary-amd64/Packages.gz
